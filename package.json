@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Sistema de gerenciamento multi-tenant para administração de empresas, clientes e usuários",
+  "description": "arda9 page",
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
