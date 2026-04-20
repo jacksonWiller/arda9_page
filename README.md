@@ -171,23 +171,3 @@ Funcionalidade completa com:
    ```bash
    amplify publish
    ```
-
-Para instruções detalhadas: [AWS Amplify Docs](https://docs.amplify.aws/react/start/quickstart/)
-
-## 🛡️ Segurança
-
-- Variáveis de ambiente protegidas
-- Rota protegida com autenticação via AuthContext
-- Dados sensíveis nunca expostos no frontend
-
-## 📄 Licença
-
-Este projeto está sob licença **MIT-0**. Veja o arquivo [LICENSE](LICENSE) para detalhes.
-
-## 👥 Contribuições
-
-Contribuições são bem-vindas! Veja [CONTRIBUTING.md](CONTRIBUTING.md) para guidelines.
-
-## 📞 Suporte
-
-Para dúvidas ou sugestões sobre o projeto, abra uma issue ou entre em contato através do formulário no site.
